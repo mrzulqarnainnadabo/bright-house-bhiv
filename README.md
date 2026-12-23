@@ -1,6 +1,6 @@
 # BHIV — Make room for colour
 
-Live management preview: https://bhiv-colour-experience-6vq9kbt7e.vercel.app
+Live management preview: https://bhiv-colour-experience.vercel.app
 
 A design-led, mobile-first digital showroom concept for Bright House Integrated Ventures Limited.
 
