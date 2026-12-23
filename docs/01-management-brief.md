@@ -1,6 +1,6 @@
 # BHIV Colour Experience — Management Preview
 
-**Live preview:** https://bhiv-colour-experience-6vq9kbt7e.vercel.app
+**Live preview:** https://bhiv-colour-experience.vercel.app
 
 ## Purpose
 Present a design-led digital showroom concept for management review and invite the information needed to build an accurate company and product catalogue.
