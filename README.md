@@ -1,12 +1,15 @@
-# BHIV Colour Experience
+# BHIV — Make room for colour
 
-A visual, mobile-first digital showroom concept for Bright House Integrated Ventures Limited.
+A design-led, mobile-first digital showroom concept for Bright House Integrated Ventures Limited.
 
-## Contents
-- `website/` — concept website
-- `assets/bhiv-logo.svg` — vector recreation of supplied BHIV identity
-- `assets/bhiv-paint-products.webp` — crop of actual product packs from the supplied showroom signboard photo (included in the downloadable preview package)
-- `docs/BHIV-Management-Preview.md` — concept rationale, research notes and management checklist
+## Experience
+- Cinematic product-led opening using the supplied showroom product image.
+- Nine product-pack views, grouped by Bright Coat, Super Bright Coat and Kablux.
+- Brand filters, interactive finish comparison and illustrative colour-mood studio.
+- Company introduction and management feedback pathway.
+
+## Product integrity
+The product photographs are crops from the showroom photograph supplied by BHIV's representative. They are not generated replacement packaging. Some label details and pack sizes are difficult to read and require management confirmation. No prices, stock levels, certifications, coverage rates or technical performance claims are invented.
 
 ## Status
-Management preview only. Product labels are transcribed from a signboard photograph and require confirmation. Colour stories are illustrative, not official BHIV shades. No pricing or technical product claims are made.
+Management preview only — not an official launch or verified catalogue. Colour palettes and finish comparisons are illustrative, not official BHIV shade samples or technical product tests.
