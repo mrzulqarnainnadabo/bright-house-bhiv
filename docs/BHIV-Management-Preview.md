@@ -1,38 +1,56 @@
 # BHIV Colour Experience — Management Preview
 
 ## Purpose
-A creative digital showroom concept prepared for Bright House Integrated Ventures Limited. It uses the paint showroom as the visual starting point because that is the clearest activity visible in the supplied signboard photograph. It is not a claim that the paint range or company profile is complete.
+Present a design-led digital showroom concept for management review and invite the information needed to build an accurate company and product catalogue.
 
-## Creative direction
-- Actual product-pack photograph supplied from the BHIV showroom signboard, cropped for product discovery.
-- Product family navigation for Bright Coat, Super Bright Coat and Kablux.
-- Colour-story inspiration palettes: Warm Welcome, Quiet Clarity and Natural Balance.
-- Clear distinction between signboard-derived facts and illustrative colour inspiration.
-- Company/contact section with details transcribed from the signboard, flagged for confirmation.
+## The idea
+The concept makes BHIV's paint products the visual centre of the experience. Visitors can explore the nine packs visible in the showroom photograph, filter by brand family, compare illustrative finish appearances and explore colour-mood directions.
 
-## Product information visible in the photograph
-- Bright Coat: Satin Paint Matt; Acrylic Emulsion Paint.
-- Super Bright Coat: Paint; a 20-litre marking is visible on some packs.
-- Kablux: Acrylic Emulsion Paint; Satin Silk Paint; Satin Matt Paint.
-These are transcriptions from the photograph, not verified product specifications. Please confirm exact product names, pack sizes, available variants and label accuracy.
+## Prepared
+- Responsive, mobile-first digital showroom.
+- Product gallery based on the supplied showroom photograph.
+- Brand-family filters for Bright Coat, Super Bright Coat and Kablux.
+- Interactive visual comparison of Matt, Satin and Silk appearances.
+- Three illustrative colour directions: Warm Welcome, Quiet Clarity and Natural Balance.
+- Company introduction and management feedback pathway.
 
-## Colour research and responsible use
-Colour can influence how people perceive an interior, but associations are not universal or guaranteed. Lighting, saturation, culture, personal experience and room purpose matter. The three palettes in the preview are design inspiration only, not BHIV's official shades or colour chart.
+## Product names transcribed from the photograph
+| Family | Visible label wording |
+|---|---|
+| Bright Coat | Satin Paint · Matt |
+| Bright Coat | Acrylic Emulsion Paint |
+| Super Bright Coat | Paint; 20 LTRS visible on some packs |
+| Kablux | Acrylic Emulsion Paint |
+| Kablux | Satin Silk Paint |
+| Kablux | Satin Matt Paint |
 
-Research consulted:
-- The Guardian Nigeria, “What colour got to do with your home” (2023): https://guardian.ng/saturday-magazine/what-colour-got-to-do-with-your-home/
-- Edward Bulmer Natural Paint, “How Colours Make You Feel: Colour Psychology in Interiors”: https://www.edwardbulmerpaint.co.uk/blogs/our-journal/how-colours-make-you-feel
-- Asian Paints, “The Ultimate Guide to Picking Wall Colours for Your House”: https://www.asianpaintsarabia.com/content/ap/en/home/guides/colour-selection-guide.html
-- University of Leeds / Harlequin Colour white paper: https://ahc.leeds.ac.uk/download/downloads/id/713/harlequin_is_the_colour_of_your_home_making_you_happy.pdf
+The photograph shows nine containers across these families. Some small label details and size markings are difficult to read and must be checked against the physical containers.
 
-## Information requested from management
-1. Confirm company name, address spelling, phone, email and registration number shown on the signboard.
-2. Confirm all company activities and which should appear in the company profile.
-3. Confirm whether Bright Coat, Super Bright Coat and Kablux are owned, manufactured, distributed or retailed by the company; confirm brand spelling and relationships.
-4. Supply original product photographs for each SKU/variant, approved names, pack sizes, finishes, use cases, descriptions and technical data sheets where available.
-5. Supply official colour charts with shade names/codes and confirm whether digital colour previews may be published.
-6. Confirm customer groups, enquiry types, approved contact person and preferred enquiry channel.
-7. Confirm whether the company wants an online catalogue only or also quote requests, dealer/stockist enquiries, WhatsApp enquiries and staff-managed lead tracking.
+## Image integrity
+Product images are crops from the original showroom photograph. They are not generated replacement packaging. The supplied photograph is angled and shows the products printed on a signboard; separate, straight-on pack photographs would enable a much stronger catalogue.
 
-## Approval safeguards
-No price, stock status, technical claim, coverage estimate, drying time, washability, warranty, certification, company history or product-performance statement has been invented. Management approval is required before public launch.
+## Colour and finish approach
+The colour studio is an inspiration tool, not BHIV's official shade chart. Colour-emotion research finds recurring associations, but these are not universal rules: context, culture, lighting, lightness, saturation and hue all matter.
+
+Matt, satin and silk describe surface-sheen appearances. Actual performance, cleanability, coverage, recommended use and suitability depend on each manufacturer's formulation and technical data. The preview avoids product-performance claims.
+
+## What management should confirm
+1. Exact spelling of product names and finishes.
+2. Clear front-label and full-container photographs for each product and pack size.
+3. Official colour chart or approved colour names/codes, if available.
+4. Confirmed pack sizes and variants.
+5. Full company business activities beyond the paint showroom.
+6. Confirmed address, contact details and preferred enquiry channel.
+7. Existing company profile, catalogue, brochures or brand assets.
+8. Main customer groups and enquiries the website should support.
+
+## Next stage
+After management feedback, refine product imagery using original pack photographs, complete the verified product catalogue, expand the company profile and confirm the enquiry journey. Public launch should wait for management approval.
+
+## Current status
+**Design demonstration only — not an official public launch or verified product catalogue.** Product names are transcribed from the supplied photograph and require confirmation. Colour stories are illustrative. No prices, stock levels, certifications, coverage rates or technical performance claims have been invented.
+
+## Research references
+- Jonauskaite & Mohr (2025), *Do we feel colours? A systematic review of 128 years of psychological research linking colours and emotions*, Psychonomic Bulletin & Review. https://link.springer.com/article/10.3758/s13423-024-02615-z
+- British Coatings Federation, *FAQs: Matt, satin, silk and gloss*. https://coatings.org.uk/page/FAQs
+- Dulux Malaysia, *Paint finishes explained*. https://www.dulux.com.my/en/colour-inspiration/type-of-paint-finishes-explained
