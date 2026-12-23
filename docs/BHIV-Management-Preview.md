@@ -1,5 +1,7 @@
 # BHIV Colour Experience — Management Preview
 
+**Live preview:** https://bhiv-colour-experience-6vq9kbt7e.vercel.app
+
 ## Purpose
 Present a design-led digital showroom concept for management review and invite the information needed to build an accurate company and product catalogue.
 
@@ -8,7 +10,7 @@ The concept makes BHIV's paint products the visual centre of the experience. Vis
 
 ## Prepared
 - Responsive, mobile-first digital showroom.
-- Product gallery based on the supplied showroom photograph.
+- Nine crop-based product views from the supplied showroom photograph.
 - Brand-family filters for Bright Coat, Super Bright Coat and Kablux.
 - Interactive visual comparison of Matt, Satin and Silk appearances.
 - Three illustrative colour directions: Warm Welcome, Quiet Clarity and Natural Balance.
@@ -27,10 +29,10 @@ The concept makes BHIV's paint products the visual centre of the experience. Vis
 The photograph shows nine containers across these families. Some small label details and size markings are difficult to read and must be checked against the physical containers.
 
 ## Image integrity
-Product images are crops from the original showroom photograph. They are not generated replacement packaging. The supplied photograph is angled and shows the products printed on a signboard; separate, straight-on pack photographs would enable a much stronger catalogue.
+The live product views are crops of the original showroom photograph uploaded to the project media library. They are not generated replacement packaging. The source is a single angled photograph of products printed on a signboard; some crops may include nearby signage or neighbouring packs. Clear, straight-on photographs of the physical containers would allow a much stronger catalogue.
 
 ## Colour and finish approach
-The colour studio is an inspiration tool, not BHIV's official shade chart. Colour-emotion research finds recurring associations, but these are not universal rules: context, culture, lighting, lightness, saturation and hue all matter.
+The colour studio is an inspiration tool, not BHIV's official shade chart. Research finds recurring colour–emotion associations, but these are not universal rules: context, culture, lighting, lightness, saturation and hue all matter.
 
 Matt, satin and silk describe surface-sheen appearances. Actual performance, cleanability, coverage, recommended use and suitability depend on each manufacturer's formulation and technical data. The preview avoids product-performance claims.
 
@@ -45,7 +47,7 @@ Matt, satin and silk describe surface-sheen appearances. Actual performance, cle
 8. Main customer groups and enquiries the website should support.
 
 ## Next stage
-After management feedback, refine product imagery using original pack photographs, complete the verified product catalogue, expand the company profile and confirm the enquiry journey. Public launch should wait for management approval.
+After management feedback, refine the product imagery using original pack photographs, complete the verified product catalogue, expand the company profile and confirm the enquiry journey. Public launch should wait for management approval.
 
 ## Current status
 **Design demonstration only — not an official public launch or verified product catalogue.** Product names are transcribed from the supplied photograph and require confirmation. Colour stories are illustrative. No prices, stock levels, certifications, coverage rates or technical performance claims have been invented.
